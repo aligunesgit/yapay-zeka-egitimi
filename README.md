@@ -664,6 +664,10 @@ Bir makalede “%97 doğruluk” gördüğünüzde ilk sorunuz “veriyi nasıl 
 
 ---
 
+## Sunum
+
+[1. gün sunumu (PowerPoint)](sunum/Yapay_Zeka_ve_Modeller.pptx) — *Yapay Zeka ve Modeller*
+
 ## Bu depodaki yardımcı dosyalar
 
 Yönergedeki kodları elle kopyalamak istemezseniz hazır dosyalar:

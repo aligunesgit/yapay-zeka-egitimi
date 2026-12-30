@@ -670,6 +670,16 @@ Bir makalede “%97 doğruluk” gördüğünüzde ilk sorunuz “veriyi nasıl 
 
 *Yapay Zeka Eğitimi 2* — 2. gün sunumu: [PowerPoint](sunum/Yapay_Zeka_Egitimi_2.pptx) · [PDF](sunum/Yapay_Zeka_Egitimi_2.pdf)
 
+### Konuk sunumları
+
+Eğitim programındaki diğer sunumlar. Her sunumun hakları kendi yazarına aittir.
+
+| Sunum | Yazar |
+| --- | --- |
+| [Yapay Zekâ Nedir](sunum/konuk-sunumlar/Yapay_Zeka_Nedir_Yilmaz_Kilicaslan.pptx) | Yılmaz Kılıçaslan |
+| [Yapay Zekâ Mimarileri](sunum/konuk-sunumlar/Yapay_Zeka_Mimarileri_Almila_Altintas.pptx) | Almila Altıntaş |
+| [RAG Masterclass](sunum/konuk-sunumlar/RAG_Masterclass_TR.pptx) | — |
+
 ## Bu depodaki yardımcı dosyalar
 
 Yönergedeki kodları elle kopyalamak istemezseniz hazır dosyalar:

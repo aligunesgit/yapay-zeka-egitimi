@@ -676,9 +676,9 @@ Eğitim programındaki diğer sunumlar. Her sunumun hakları kendi yazarına ait
 
 | Sunum | Yazar |
 | --- | --- |
-| [Yapay Zekâ Nedir](sunum/konuk-sunumlar/Yapay_Zeka_Nedir_Yilmaz_Kilicaslan.pptx) | Yılmaz Kılıçaslan |
-| [Yapay Zekâ Mimarileri](sunum/konuk-sunumlar/Yapay_Zeka_Mimarileri_Almila_Altintas.pptx) | Almila Altıntaş |
-| [RAG Masterclass](sunum/konuk-sunumlar/RAG_Masterclass_TR.pptx) | — |
+| [Yapay Zekâ Nedir](sunum/Yapay_Zeka_Nedir_Yilmaz_Kilicaslan.pptx) | Yılmaz Kılıçaslan |
+| [Yapay Zekâ Mimarileri](sunum/Yapay_Zeka_Mimarileri_Almila_Altintas.pptx) | Almila Altıntaş |
+| [RAG Masterclass](sunum/RAG_Masterclass_TR.pptx) | — |
 
 ## Bu depodaki yardımcı dosyalar
 
